@@ -1,5 +1,4 @@
-# Welcome to the Zarbleflip wiki!
+# Welcome to the Zarblestack wiki!
 
-### Zarbleflip will be a next-level '3d' base game where players are on a "treadmill" like obstacle course and must jump and duck to avoid passing obstacles. The uniqueness comes from a strange 3d effect where you flip between levels. Maybe.
-
+###Zarble stack is a game where you a character walks back and forth on a 2d plane, attempting to catch clean dishes the dishwasher throws in the air, while avoiding the dirty dishes thrown by the wait staff.
 
