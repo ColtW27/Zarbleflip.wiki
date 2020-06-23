@@ -1,1 +1,1 @@
-What is needed?
+There will be no need for a back end, as data does not need to be fetched from a database. All rendered models are preloaded.
