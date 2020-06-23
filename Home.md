@@ -1,4 +1,4 @@
-# Welcome to the Zarblestack wiki!
+### Welcome to the Zarbledoo Wiki!
 
-###Zarble stack is a game where you a character walks back and forth on a 2d plane, attempting to catch clean dishes the dishwasher throws in the air, while avoiding the dirty dishes thrown by the wait staff.
+## Zarbledoo is is a game where you fly a plane through rings that appear on the screen that move towards you. Players will earn a score based on how long they can fly without running into an obstacle. 
 
