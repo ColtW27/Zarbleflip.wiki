@@ -2,6 +2,7 @@
 * Javascript
 ### Models
 * opengameart.org
-* Plane model by Eric Buisson ~2017
+* Plane model - f-22 Raptor by Ejesper117 on sketchfab.com
 ### Libraries
  * Three.js
+ * Webgl
